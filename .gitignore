@@ -16,7 +16,7 @@ lerna-debug.log*
 
 
 
-node_modules
+node_modules/
 
 dist
 
@@ -29,7 +29,6 @@ dist-ssr
 # Editor directories and files
 
 
-!.vscode/extensions.json
 
 .idea
 
@@ -45,4 +44,9 @@ dist-ssr
 
 *.sw?
 
-config.bat
+.env
+.env.*
+!.env.example
+!.env.template
+.vscode/*
+!.vscode/extensions.json
